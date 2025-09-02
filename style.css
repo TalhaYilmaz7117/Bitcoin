@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Libertinus+Keyboard&family=Story+Script&display=swap');
+
+body {
+    background-color: lightgrey;
+}
+
+.baslik {
+    text-align: left;
+    font-family: "Libertinus Keyboard", system-ui;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.açıklama {
+    position: relative;
+    text-align: center;
+    font-family: "Story Script", sans-serif;
+}
+
+.container {
+    box-sizing: border-box;
+    padding: 2 rem;
+    width: 100%;
+    height: auto;
+    border: 2px solid black;
+    background-color: yellow;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+    float: center;
+    border-radius: 20px;
+    border: 2px solid black;
+}
+
+.content {
+    background-color: yellow;
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+    border: 2px solid black;
+    text-align: center;
+    margin-top: 0.5rem;
+}
+
+.bitcoin-nedir {
+    font-family: "Bebas Neue", system-ui;
+    font-size: 1.5rem;
+    text-align: center;
+    background-color: yellow;
+    border: 2px solid black;
+    border-radius: 20px;
+    margin-top: 1rem;
+}
+
+.bitcoin-alma {
+    font-family: "Bebas Neue", system-ui;
+    font-size: 1.5rem;
+    text-align: center;
+    background-color: yellow;
+    border: 2px solid black;
+    border-radius: 10px;
+    margin-top: 1rem;
+}
+
+.bitcoin-alma a {
+    padding: 0.5rem;
+    text-decoration: none;
+    color: black;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 1rem;
+}
+
+.bitcoin-alma a:hover {
+    background-color: black;
+    color: white;
+    border: 2px solid white;
+    transition: 0.5s;
+}
+
+.footer {
+    text-align: center;
+    font-size: 1rem;
+    text-align: center;
+    background-color: yellow;
+    border: 2px solid black;
+    border-radius: 20px;
+    margin-top: 1rem;
+}
+
+.yt {
+    width: 10rem;
+    height: auto;
+    border: 2px solid black;
+    margin-top: 1rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 2rem;
+    border-radius: 20px;
+    background-color: tomato;
+    text-align: center;
+
+    a {
+        text-decoration: none;
+        color: tomato;
+        font-size: 1.5rem;
+        border: 2px solid black;
+        background-color: white;
+        padding: 0.5rem;
+        border-radius: 10px;
+    }
+
+    p {
+        font-size: 1.5rem;
+        margin-bottom: 3rem;
+    }
+
+    a:hover {
+        background-color: rgb(138, 34, 15);
+        color: white;
+        border: 2px solid black;
+        transition: 0.5s;
+    }
+}
+
+
+.ig {
+    width: 10rem;
+    height: auto;
+    border: 2px solid black;
+    margin-top: 1rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 2rem;
+    border-radius: 20px;
+    background-color: rgb(152, 8, 230) ;
+    text-align: center;
+
+    a {
+        text-decoration: none;
+        color: rgb(152, 8, 230);
+        font-size: 1.5rem;
+        border: 2px solid black;
+        background-color: white;
+        padding: 0.5rem;
+        border-radius: 10px;
+    }
+
+    p {
+        font-size: 1.5rem;
+        margin-bottom: 3rem;
+    }
+
+    a:hover {
+        background-color: pink;
+        color: black;
+        border: 2px solid black;
+        transition: 0.5s;
+    }
+}
+
+
+.iletisim {
+    width: 10rem;
+    height: auto;
+    border: 2px solid black;
+    margin-top: 1rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 2rem;
+    border-radius: 20px;
+    background-color: rgb(8, 211, 146) ;
+    text-align: center;
+
+    a {
+        text-decoration: none;
+        color: black;
+        font-size: 1rem;
+        border: 2px solid black;
+        background-color: white;
+        padding: 0.5rem;
+        border-radius: 10px;
+    }
+
+    p {
+        font-size: 1.5rem;
+        margin-bottom: 3rem;
+    }
+
+    a:hover {
+        background-color: lightgreen;
+        color: black;
+        border: 2px solid black;
+        transition: 0.5s;
+    }
+}
+
